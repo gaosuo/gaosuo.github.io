@@ -187,9 +187,11 @@ Experience
 Academic Activities
 ------
 **Associate Editor**
+- [Cluster Computing](https://link.springer.com/journal/10586/editorial-board) (JCR Q1)
 - [Journal of King Saud University Computer and Information Sciences](https://link.springer.com/journal/44443) (JCR Q1)
 - [PLOS One](https://journals.plos.org/plosone/) (JCR Q2)
 - [Expert Systems](https://onlinelibrary.wiley.com/journal/14680394) (JCR Q2)
+- [Scientific Reports](https://journals.plos.org/plosone/) (JCR Q1)
 - [International Journal of Information Security and Privacy](https://www.igi-global.com/journal/international-journal-information-security-privacy/1096) (JCR Q4)
 - [Frontiers in Imaging](https://www.frontiersin.org/journals/imaging)
 
