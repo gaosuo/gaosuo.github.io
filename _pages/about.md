@@ -209,7 +209,7 @@ Academic Activities
 | [Future Internet](https://www.mdpi.com/journal/futureinternet) | Q2 |
 | [Computers](https://www.mdpi.com/journal/computers) | Q2 |
 | [China Communications（中国通信）](http://www.cic-chinacommunications.cn/EN/home) | Q3 |
-| [NYDA](https://www.revistadyna.com/scientific-board) | Q4 |
+| [DYNA](https://www.revistadyna.com/scientific-board) | Q4 |
 | [International Journal of Modeling, Simulation, and Scientific Computing](https://www.worldscientific.com/worldscinet/ijmssc) | Q4 |
 | [Chaos Theory and Applications](https://dergipark.org.tr/en/pub/chaos) | — |
 | [Nonlinear Science and Control Engineering](https://www.accscience.com/journal/NSCE) | — |
