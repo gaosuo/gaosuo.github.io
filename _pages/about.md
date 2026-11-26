@@ -186,28 +186,36 @@ Experience
 
 Academic Activities
 ------
-**Associate Editor**
-- [Cluster Computing](https://link.springer.com/journal/10586/editorial-board) (JCR Q1)
-- [Journal of King Saud University Computer and Information Sciences](https://link.springer.com/journal/44443) (JCR Q1)
-- [PLOS One](https://journals.plos.org/plosone/) (JCR Q2)
-- [Expert Systems](https://onlinelibrary.wiley.com/journal/14680394) (JCR Q2)
-- [Scientific Reports](https://journals.plos.org/plosone/) (JCR Q1)
-- [International Journal of Information Security and Privacy](https://www.igi-global.com/journal/international-journal-information-security-privacy/1096) (JCR Q4)
-- [Frontiers in Imaging](https://www.frontiersin.org/journals/imaging)
+## Academic Activities
 
-**Editorial board member**
-- [中国通信(China Communications)](http://www.cic-chinacommunications.cn/EN/home) (JCR Q3)
-- [NYDA](https://www.revistadyna.com/scientific-board) (JCR Q4)
-- [Mathematics](https://www.mdpi.com/journal/mathematics) (JCR Q1)
-- [Big Data and Cognitive Computing](https://www.mdpi.com/journal/BDCC) (JCR Q1)
-- [Future Internet](https://www.mdpi.com/journal/futureinternet)(JCR Q2)
-- [Computers](https://www.mdpi.com/journal/computers)(JCR Q2)
-- [International Journal of Modeling, Simulation, and Scientific Computing](https://www.worldscientific.com/worldscinet/ijmssc) (JCR Q4)
-- [Chaos Theory and Applications](https://dergipark.org.tr/en/pub/chaos) 
-- [Nonlinear Science and Control Engineering](https://www.accscience.com/journal/NSCE)
-- [Chaos and Fractals](https://journals.adbascientific.com/chf/about)
-- [Journal of Machine Learning and Information Security](https://www.sciltp.com/journals/jmlis/)
-- [AI in Food](https://www.keaipublishing.com/en/journals/ai-in-food/)
+### Associate Editor
+
+| Journal | JCR Quartile |
+| :--- | :---: |
+| [Cluster Computing](https://link.springer.com/journal/10586/editorial-board) | Q1 |
+| [Journal of King Saud University Computer and Information Sciences](https://link.springer.com/journal/44443) | Q1 |
+| Scientific Reports | Q1 |
+| [PLOS ONE](https://journals.plos.org/plosone/) | Q2 |
+| [Expert Systems](https://onlinelibrary.wiley.com/journal/14680394) | Q2 |
+| [International Journal of Information Security and Privacy](https://www.igi-global.com/journal/international-journal-information-security-privacy/1096) | Q4 |
+| [Frontiers in Imaging](https://www.frontiersin.org/journals/imaging) | — |
+
+### Editorial Board Member
+
+| Journal | JCR Quartile |
+| :--- | :---: |
+| [Mathematics](https://www.mdpi.com/journal/mathematics) | Q1 |
+| [Big Data and Cognitive Computing](https://www.mdpi.com/journal/BDCC) | Q1 |
+| [Future Internet](https://www.mdpi.com/journal/futureinternet) | Q2 |
+| [Computers](https://www.mdpi.com/journal/computers) | Q2 |
+| [China Communications（中国通信）](http://www.cic-chinacommunications.cn/EN/home) | Q3 |
+| [NYDA](https://www.revistadyna.com/scientific-board) | Q4 |
+| [International Journal of Modeling, Simulation, and Scientific Computing](https://www.worldscientific.com/worldscinet/ijmssc) | Q4 |
+| [Chaos Theory and Applications](https://dergipark.org.tr/en/pub/chaos) | — |
+| [Nonlinear Science and Control Engineering](https://www.accscience.com/journal/NSCE) | — |
+| [Chaos and Fractals](https://journals.adbascientific.com/chf/about) | — |
+| [Journal of Machine Learning and Information Security](https://www.sciltp.com/journals/jmlis/) | — |
+| [AI in Food](https://www.keaipublishing.com/en/journals/ai-in-food/) | — |
 
 **Guest Editor**
 - Special Issue Editor: [Computers](https://susy.mdpi.com/academic-si/SXBhVVpqczJUT2lqYlkyYkRjUkRKdz09) (JCR Q1)
