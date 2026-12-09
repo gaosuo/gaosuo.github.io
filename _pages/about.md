@@ -195,6 +195,7 @@ Academic Activities
 | [Cluster Computing](https://link.springer.com/journal/10586/editorial-board) | Q1 |
 | [Journal of King Saud University Computer and Information Sciences](https://link.springer.com/journal/44443) | Q1 |
 | [Scientific Reports](https://www.nature.com/srep/editors) | Q1 |
+| [The European Physical Journal Plus] | Q2 |
 | [PLOS ONE](https://journals.plos.org/plosone/) | Q2 |
 | [Expert Systems](https://onlinelibrary.wiley.com/journal/14680394) | Q2 |
 | [International Journal of Information Security and Privacy](https://www.igi-global.com/journal/international-journal-information-security-privacy/1096) | Q4 |
